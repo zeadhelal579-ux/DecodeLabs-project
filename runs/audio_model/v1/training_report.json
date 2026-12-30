@@ -1,0 +1,92 @@
+{
+  "data": "synthetic gearbox audio, with independent run seeds and held-out test perturbations",
+  "matching_tolerance_ms": 75,
+  "split_counts": {
+    "train": 112,
+    "validation": 32,
+    "test": 40
+  },
+  "test_duration_s": 926.500875,
+  "train_candidate_count": 5805,
+  "train_positive_candidates": 169,
+  "mlp_iterations": 83,
+  "models": {
+    "dsp": {
+      "threshold_from_validation": 7.0539616075832905,
+      "validation": {
+        "detected": 28,
+        "false_alarms": 37,
+        "missed": 20,
+        "precision": 0.4307692307692308,
+        "recall": 0.5833333333333334,
+        "f1": 0.49557522123893805,
+        "false_alarms_per_hour": 175.12376456273,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.24798559535543774
+      },
+      "test": {
+        "detected": 17,
+        "false_alarms": 34,
+        "missed": 43,
+        "precision": 0.3333333333333333,
+        "recall": 0.2833333333333333,
+        "f1": 0.3063063063063063,
+        "false_alarms_per_hour": 132.1099669765557,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.14759464055824623
+      }
+    },
+    "mlp": {
+      "threshold_from_validation": 0.32,
+      "validation": {
+        "detected": 42,
+        "false_alarms": 3,
+        "missed": 6,
+        "precision": 0.9333333333333333,
+        "recall": 0.875,
+        "f1": 0.9032258064516129,
+        "false_alarms_per_hour": 14.199224153734866,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.24074011759012137
+      },
+      "test": {
+        "detected": 55,
+        "false_alarms": 0,
+        "missed": 5,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348,
+        "false_alarms_per_hour": 0.0,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.17027190693319483
+      }
+    },
+    "yamnet_context": {
+      "threshold_from_validation": 0.54,
+      "validation": {
+        "detected": 32,
+        "false_alarms": 32,
+        "missed": 16,
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285714,
+        "false_alarms_per_hour": 151.4583909731719,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.24093550743042869
+      },
+      "test": {
+        "detected": 43,
+        "false_alarms": 46,
+        "missed": 17,
+        "precision": 0.48314606741573035,
+        "recall": 0.7166666666666667,
+        "f1": 0.5771812080536913,
+        "false_alarms_per_hour": 178.73701414475184,
+        "matched_sector_accuracy": 1.0,
+        "median_timing_error_ms": 0.15730479634967764
+      }
+    }
+  },
+  "preferred_by_validation": "mlp",
+  "training_seconds": 18.36
+}

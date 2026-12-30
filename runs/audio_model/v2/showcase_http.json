@@ -1,0 +1,56 @@
+{
+  "CVR-02": {
+    "recording_id": "eb5303f7a3b54091b63266d2c72ddd35",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      2,
+      6
+    ],
+    "event_count": 6
+  },
+  "GBX-01": {
+    "recording_id": "4265ef13eacf446fa744d18c853ad0cb",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      4
+    ],
+    "event_count": 2
+  },
+  "MIX-04": {
+    "recording_id": "f6539644c19d49adb6935553ff9d85cb",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      1,
+      4,
+      7
+    ],
+    "event_count": 9
+  },
+  "PKG-06": {
+    "recording_id": "128ae0ba9aee4d1692c52d7a1212881c",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      2,
+      5,
+      8
+    ],
+    "event_count": 9
+  },
+  "PMP-03": {
+    "recording_id": "fe574f38e7894a71826743eeb1017ab9",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      3
+    ],
+    "event_count": 3
+  },
+  "ROL-05": {
+    "recording_id": "dc8167f4da9940d8ac9fb6ea22c59379",
+    "model_version": "v2:388a03f1d7ed",
+    "sectors": [
+      3,
+      6
+    ],
+    "event_count": 6
+  }
+}

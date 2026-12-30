@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "audio": "gearbox_healthy.wav",
+  "duration_s": 16.0,
+  "model": "mlp",
+  "threshold": 0.32,
+  "status": "no_repeating_fault_detected",
+  "encoder_index_available": true,
+  "gear_scope_source": null,
+  "events": []
+}

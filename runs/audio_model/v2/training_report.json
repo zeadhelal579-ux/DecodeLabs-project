@@ -1,0 +1,74 @@
+{
+  "training_runs": 800,
+  "validation_runs": 200,
+  "test": {
+    "source": "fresh synthetic reference-aligned recordings",
+    "new_seed": 69421,
+    "runs": 160,
+    "duration_s": 3800.144625
+  },
+  "selection": {
+    "feature_mode": "contrast",
+    "threshold": 0.5600000000000002,
+    "tolerance": 0.015,
+    "support_ratio": 0.65,
+    "validation": {
+      "detected": 217,
+      "false_alarms": 35,
+      "missed": 83,
+      "precision": 0.8611111111111112,
+      "recall": 0.7233333333333334,
+      "f1": 0.7862318840579711,
+      "false_alarms_per_hour": 26.08721881171088,
+      "matched_sector_accuracy": 0.9861751152073732,
+      "median_timing_error_ms": 0.188000000000077
+    }
+  },
+  "v1_mlp": {
+    "detected": 124,
+    "false_alarms": 3100,
+    "missed": 111,
+    "precision": 0.038461538461538464,
+    "recall": 0.5276595744680851,
+    "f1": 0.071697022260769,
+    "false_alarms_per_hour": 2936.730335625056,
+    "matched_sector_accuracy": 0.9919354838709677,
+    "median_timing_error_ms": 0.31200000000009
+  },
+  "boosting_legacy_grouping": {
+    "threshold": 0.51,
+    "validation": {
+      "detected": 211,
+      "false_alarms": 95,
+      "missed": 89,
+      "precision": 0.6895424836601307,
+      "recall": 0.7033333333333334,
+      "f1": 0.6963696369636964,
+      "false_alarms_per_hour": 70.80816534607239,
+      "matched_sector_accuracy": 1.0,
+      "median_timing_error_ms": 0.188000000000077
+    },
+    "test": {
+      "detected": 158,
+      "false_alarms": 180,
+      "missed": 77,
+      "precision": 0.46745562130177515,
+      "recall": 0.6723404255319149,
+      "f1": 0.5514834205933682,
+      "false_alarms_per_hour": 170.51982593951936,
+      "matched_sector_accuracy": 0.9936708860759493,
+      "median_timing_error_ms": 0.31200000000009
+    }
+  },
+  "v2": {
+    "detected": 164,
+    "false_alarms": 32,
+    "missed": 71,
+    "precision": 0.8367346938775511,
+    "recall": 0.6978723404255319,
+    "f1": 0.7610208816705336,
+    "false_alarms_per_hour": 30.31463572258122,
+    "matched_sector_accuracy": 0.9878048780487805,
+    "median_timing_error_ms": 0.31200000000003447
+  }
+}
