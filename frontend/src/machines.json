@@ -1,0 +1,623 @@
+[
+  {
+    "id": "GBX-01",
+    "name": "ناقل الحركة الرئيسي",
+    "kind": "ناقل شبكي",
+    "layout": "grid",
+    "period": 8,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 166,
+        "y": 39,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 231,
+        "y": 39,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 296,
+        "y": 39,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G04",
+        "x": 361,
+        "y": 39,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 426,
+        "y": 39,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G06",
+        "x": 491,
+        "y": 39,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G07",
+        "x": 166,
+        "y": 104,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G08",
+        "x": 231,
+        "y": 104,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G09",
+        "x": 296,
+        "y": 104,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G10",
+        "x": 361,
+        "y": 104,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G11",
+        "x": 426,
+        "y": 104,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G12",
+        "x": 491,
+        "y": 104,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G13",
+        "x": 166,
+        "y": 169,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G14",
+        "x": 231,
+        "y": 169,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G15",
+        "x": 296,
+        "y": 169,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G16",
+        "x": 361,
+        "y": 169,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G17",
+        "x": 426,
+        "y": 169,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G18",
+        "x": 491,
+        "y": 169,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G19",
+        "x": 166,
+        "y": 234,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G20",
+        "x": 231,
+        "y": 234,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G21",
+        "x": 296,
+        "y": 234,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G22",
+        "x": 361,
+        "y": 234,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G23",
+        "x": 426,
+        "y": 234,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G24",
+        "x": 491,
+        "y": 234,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G25",
+        "x": 166,
+        "y": 299,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G26",
+        "x": 231,
+        "y": 299,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G27",
+        "x": 296,
+        "y": 299,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G28",
+        "x": 361,
+        "y": 299,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G29",
+        "x": 426,
+        "y": 299,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G30",
+        "x": 491,
+        "y": 299,
+        "radius": 32,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "CVR-02",
+    "name": "مخفض سير النقل",
+    "kind": "ناقل خطي",
+    "layout": "linear",
+    "period": 4.8,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 120,
+        "y": 168,
+        "radius": 48,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 206,
+        "y": 166,
+        "radius": 40,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 272,
+        "y": 165,
+        "radius": 30,
+        "direction": 1
+      },
+      {
+        "id": "G04",
+        "x": 327,
+        "y": 164,
+        "radius": 26,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 392,
+        "y": 164,
+        "radius": 42,
+        "direction": 1
+      },
+      {
+        "id": "G06",
+        "x": 468,
+        "y": 166,
+        "radius": 38,
+        "direction": -1
+      },
+      {
+        "id": "G07",
+        "x": 532,
+        "y": 165,
+        "radius": 29,
+        "direction": 1
+      },
+      {
+        "id": "G08",
+        "x": 588,
+        "y": 165,
+        "radius": 31,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "PMP-03",
+    "name": "مضخة تروس مزدوجة",
+    "kind": "حجرتا ضخ",
+    "layout": "pump",
+    "period": 5.6,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 110,
+        "y": 160,
+        "radius": 55,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 211,
+        "y": 160,
+        "radius": 49,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 255,
+        "y": 244,
+        "radius": 48,
+        "direction": 1
+      },
+      {
+        "id": "G04",
+        "x": 444,
+        "y": 244,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 488,
+        "y": 160,
+        "radius": 49,
+        "direction": 1
+      },
+      {
+        "id": "G06",
+        "x": 589,
+        "y": 160,
+        "radius": 55,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "MIX-04",
+    "name": "خلاط بنقل كوكبي",
+    "kind": "مركز كوكبي وأذرع قيادة",
+    "layout": "planetary",
+    "period": 7.2,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 350,
+        "y": 167,
+        "radius": 52,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 350,
+        "y": 73,
+        "radius": 41,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 444,
+        "y": 167,
+        "radius": 41,
+        "direction": -1
+      },
+      {
+        "id": "G04",
+        "x": 350,
+        "y": 261,
+        "radius": 41,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 256,
+        "y": 167,
+        "radius": 41,
+        "direction": -1
+      },
+      {
+        "id": "G06",
+        "x": 147,
+        "y": 239,
+        "radius": 36,
+        "direction": 1
+      },
+      {
+        "id": "G07",
+        "x": 177,
+        "y": 175,
+        "radius": 36,
+        "direction": -1
+      },
+      {
+        "id": "G08",
+        "x": 489,
+        "y": 73,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G09",
+        "x": 551,
+        "y": 74,
+        "radius": 32,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "ROL-05",
+    "name": "وحدة الدرافيل",
+    "kind": "بكرتان متوازيتان",
+    "layout": "rollers",
+    "period": 6.4,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 112,
+        "y": 108,
+        "radius": 44,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 207,
+        "y": 115,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 302,
+        "y": 108,
+        "radius": 44,
+        "direction": 1
+      },
+      {
+        "id": "G04",
+        "x": 397,
+        "y": 115,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 492,
+        "y": 108,
+        "radius": 44,
+        "direction": 1
+      },
+      {
+        "id": "G06",
+        "x": 587,
+        "y": 115,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G07",
+        "x": 112,
+        "y": 210,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G08",
+        "x": 207,
+        "y": 203,
+        "radius": 44,
+        "direction": 1
+      },
+      {
+        "id": "G09",
+        "x": 302,
+        "y": 210,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G10",
+        "x": 397,
+        "y": 203,
+        "radius": 44,
+        "direction": 1
+      },
+      {
+        "id": "G11",
+        "x": 492,
+        "y": 210,
+        "radius": 48,
+        "direction": -1
+      },
+      {
+        "id": "G12",
+        "x": 587,
+        "y": 203,
+        "radius": 44,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "PKG-06",
+    "name": "موزّع ماكينة التعبئة",
+    "kind": "ناقل على شكل U",
+    "layout": "indexer",
+    "period": 3.8,
+    "gears": [
+      {
+        "id": "G01",
+        "x": 127,
+        "y": 79,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G02",
+        "x": 194,
+        "y": 79,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G03",
+        "x": 261,
+        "y": 79,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G04",
+        "x": 328,
+        "y": 79,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G05",
+        "x": 395,
+        "y": 79,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G06",
+        "x": 462,
+        "y": 79,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G07",
+        "x": 529,
+        "y": 79,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G08",
+        "x": 529,
+        "y": 147,
+        "radius": 36,
+        "direction": -1
+      },
+      {
+        "id": "G09",
+        "x": 529,
+        "y": 216,
+        "radius": 36,
+        "direction": 1
+      },
+      {
+        "id": "G10",
+        "x": 529,
+        "y": 281,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G11",
+        "x": 462,
+        "y": 281,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G12",
+        "x": 395,
+        "y": 281,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G13",
+        "x": 328,
+        "y": 281,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G14",
+        "x": 261,
+        "y": 281,
+        "radius": 32,
+        "direction": 1
+      },
+      {
+        "id": "G15",
+        "x": 194,
+        "y": 281,
+        "radius": 32,
+        "direction": -1
+      },
+      {
+        "id": "G16",
+        "x": 127,
+        "y": 281,
+        "radius": 32,
+        "direction": 1
+      }
+    ]
+  }
+]

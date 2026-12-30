@@ -1,0 +1,31 @@
+{
+  "gear_count": 30,
+  "teeth_per_gear": 24,
+  "rotation_period_s": 8,
+  "fps": 24,
+  "duration_s": 16,
+  "sample_rate_hz": 48000,
+  "audio_channels": 1,
+  "audio_synthetic": true,
+  "encoder_phase_convention": "0 at frame 1; sector 1 = [0, 1) seconds after index",
+  "events": [
+    {
+      "gear_id": "G17",
+      "time_s": 3.5,
+      "frame": 85,
+      "audio_sample": 168000,
+      "sector": 4,
+      "phase_deg": 157.5,
+      "defect": "cracked tooth root"
+    },
+    {
+      "gear_id": "G17",
+      "time_s": 11.5,
+      "frame": 277,
+      "audio_sample": 552000,
+      "sector": 4,
+      "phase_deg": 157.5,
+      "defect": "cracked tooth root"
+    }
+  ]
+}
