@@ -1,0 +1,11 @@
+{
+  "captureId": "FLEET-FAULTS-v2",
+  "machines": {
+    "GBX-01": [{"gearId":"G17","phase":0.4375,"kind":"crack"}],
+    "CVR-02": [{"gearId":"G02","phase":0.19,"kind":"chip"},{"gearId":"G06","phase":0.68,"kind":"crack"}],
+    "PMP-03": [{"gearId":"G03","phase":0.29,"kind":"wear"}],
+    "MIX-04": [{"gearId":"G01","phase":0.07,"kind":"wear"},{"gearId":"G04","phase":0.45,"kind":"crack"},{"gearId":"G08","phase":0.81,"kind":"chip"}],
+    "ROL-05": [{"gearId":"G02","phase":0.31,"kind":"chip"},{"gearId":"G09","phase":0.72,"kind":"crack"}],
+    "PKG-06": [{"gearId":"G05","phase":0.18,"kind":"crack"},{"gearId":"G08","phase":0.56,"kind":"chip"},{"gearId":"G13","phase":0.92,"kind":"wear"}]
+  }
+}
