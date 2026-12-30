@@ -1,48 +1,68 @@
-# DecodeLabs | Industrial Gearbox Acoustic Monitoring
+# واجهة مراقبة ماكينة التروس
 
-An industrial predictive-maintenance demonstration that analyzes machine recordings, detects recurring acoustic impulses synchronized with shaft rotation, and presents fault sectors for maintenance review.
+لوحة متابعة عربية بواجهة RTL. نظرة عامة فيها 6 ماكينات للعرض، وعدد وشكل التروس وصوت ونتيجة فحص مستقلة لكل ماكينة. شاشة كل ماكينة تعرض آخر تنبيه والقطاع والزاوية، وتسجيلًا قابلًا للتشغيل والقفز لتوقيت التكة. التروس الملوّنة هي معرّفات مرشحة من خريطة الحساس في الباك إند. معاينة حركة Blender الأصلية متاحة للناقل الرئيسي في تسجيله المعيوب. باقي المعاينات فيها حركة تخطيطية متزامنة مع صوت الماكينة المختارة.
 
-## Features
+## التشغيل المحلي
 
-- Six simulated industrial machines with distinct gear layouts, sound and injected fault scenarios.
-- PCM WAV ingestion, optional encoder CSV and phase-sector grouping.
-- Interactive gear map, waveform, audio playback and synchronized Blender simulation.
-- Alert review, recording history, machine/source filters and CSV reports.
-- V2 acoustic feature extraction and HistGradientBoosting classification.
+شغّل [الباك إند](../backend/README.md) على بورت 8000، ثم نفّذ من فولدر `frontend`:
 
-## Technology
+```bash
+npm ci
+npm run dev
+```
 
-| Layer | Stack |
-| --- | --- |
-| Frontend | React, TypeScript, Vite, Lucide |
-| Backend | Python, FastAPI, SQLite |
-| AI | NumPy, SciPy, scikit-learn, HistGradientBoosting, YAMNet experiments |
-| Simulation | Blender, synthetic acoustic signatures, encoder references |
-| Deployment showcase | Vite, browser-local data and acoustic demonstration |
+افتح [اللوحة المحلية](http://127.0.0.1:5173/). Vite بيمرّر طلبات `/health` و`/api` للباك إند المحلي. تقدر تغيّر العنوان بمتغير `GEARBOX_API_URL` قبل تشغيل Vite.
 
-Original V2 evaluation on held-out synthetic data reported F1 of 0.761. The curated six-machine showcase detected all 12 injected fault sectors. Real-world factory validation remains necessary.
+- **نظرة عامة** تعرض خريطة التروس وبطاقة التنبيه والموجة الصوتية. اضغط على وقت التكة للانتقال لها في المشغّل.
+- **سجل التنبيهات** يدعم فلترة الماكينة والمصدر وحالة المراجعة، ويفتح تفاصيل التنبيه. تصدير CSV يشمل كل التنبيهات المطابقة للفلتر.
+- **التسجيلات والتقارير** يعرض نتائج الفحص والتوقيت والمصدر، ويصدر تقرير CSV للتسجيلات المطابقة للفلتر. رفع تسجيل جديد يتم من أي شاشة.
 
-## Repository branches
+## البناء والتحقق
 
-| Branch | Contents |
-| --- | --- |
-| [main](../../tree/main) | Project overview |
-| [frontend](../../tree/frontend) | Original dashboard source with optimized web media |
-| [backend](../../tree/backend) | Full API, source dependencies, V2 weights, simulation inputs, documentation and tests |
-| [ai](../../tree/ai) | Acoustic ML models, training and inference, saved V1/V2 weights and evaluation |
-| [simulation](../../tree/simulation) | Blender and synthetic simulation source, original scene and audio archives |
-| [frontend-deploy](../../tree/frontend-deploy) | Full dashboard ready for Vercel |
+```bash
+npm run build
+npx playwright install chromium
+npm test
+```
 
-## Public showcase
+اختبار المتصفح يشغّل باك إند منفصل بقاعدة مؤقتة، ويرفع عينتَي Blender، ثم يفحص التروس المرشحة والقفز الزمني والتصدير والمراجعة ورفع تسجيل من الواجهة. لاختبار متصفح Chromium موجود محليًا، اضبط `PLAYWRIGHT_CHROME` على مسار التطبيق.
 
-Explore six machines, 26 sample inspection records and 30 alerts. Switch fault sectors, listen to real simulated machine recordings, view the Blender simulation, review alerts, filter history and export CSV. A recording upload uses local browser signal analysis, while the saved detection results come from the actual V2 model. The production model is implemented in the backend/AI branches.
+`npm run preview` يعرض نسخة البناء بنفس الـproxy. ملفات البناء تحت `dist/`، وتشغيلها على خادم آخر يحتاج تمرير `/api` و`/health` للباك إند.
 
-Vercel settings: production branch `frontend-deploy`, root `.`, Vite framework, build `npm run build`, output `dist`. No environment variables are required.
+## تجهيز ماكينات العرض الست
 
-## Local source
+من جذر DecodeLabs، شغّل الباك إند بأوزان V2 وخريطة حساسات العرض:
 
-Combine the backend branch's root layout with the frontend branch under `frontend/` and frontend-deploy under `front-deploy/`. The backend launcher restores the original pilot WAVs from its archive when needed. The simulation branch includes the original full-resolution media and Blender scene as split archives. Generated training audio and the separately licensed public benchmark can be reproduced or obtained using the documented scripts and source links. Local SQLite data is excluded.
+```bash
+GEARBOX_SENSOR_MAP="$(backend/.venv/bin/python -m simulation.gearbox.showcase --sensor-map)" \
+  backend/.venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
 
-## العربية
+في طرفية تانية ارفع تسجيلات العرض:
 
-مشروع مراقبة صوتية للتروس يربط النبضات المتكررة بزاوية دوران الماكينة ويعرض تنبيهات الصيانة على لوحة عربية تفاعلية. نسخة العرض تتضمن نتائج النموذج الأصلية وأصوات الماكينات والمحاكاة وتقارير الفحص.
+```bash
+backend/.venv/bin/python -m backend.seed_demo --fault-showcase
+```
+
+اختار ماكينة من كروت العرض. الخريطة توضح الشرخ أو السن المكسور أو التآكل اللي اتزرع في سيناريو المحاكاة باللون الأحمر. بطاقة التنبيه تعرض نتيجة الموديل لكل قطاع، والتروس الكهرمان ضمن نطاق الحساس. التسجيلات القديمة محفوظة في السجل مع نسخة الموديل اللي حللتها.
+
+| ماكينة العرض | عدد التروس | عدد الأعطال المزروعة | القطاعات |
+| --- | ---: | ---: | --- |
+| ناقل الحركة الرئيسي `GBX-01` | 30 | 1 | 4 |
+| مخفض سير النقل `CVR-02` | 8 | 2 | 2، 6 |
+| مضخة تروس مزدوجة `PMP-03` | 6 | 1 | 3 |
+| خلاط بنقل كوكبي `MIX-04` | 9 | 3 | 1، 4، 7 |
+| وحدة الدرافيل `ROL-05` | 12 | 2 | 3، 6 |
+| موزّع ماكينة التعبئة `PKG-06` | 16 | 3 | 2، 5، 8 |
+
+[ملف سيناريوهات العرض](../runs/gearbox-showcase/manifest.json) · [نتائج التحليل الفعلية من الـAPI](../runs/audio_model/v2/showcase_http.json)
+
+
+## مرجع الجزء
+
+frontend لعرض الموجة والخريطة وتشغيل المقاطع
+
+[خريطة الملفات والاختبارات](../docs/architecture/frontend.md) · [دليل المشروع](../main.md)
+
+
+مسارات الصوت والتشفير داخل `manifest.json` نسبية لمجلد الملف. من جذر DecodeLabs اختبر الملفات الستة بالأمر `python3 -B tests/test_manifest.py`.
