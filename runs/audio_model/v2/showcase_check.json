@@ -1,0 +1,86 @@
+[
+  {
+    "machine": "GBX-01",
+    "expected": [
+      4
+    ],
+    "detected": [
+      4
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 2
+  },
+  {
+    "machine": "CVR-02",
+    "expected": [
+      2,
+      6
+    ],
+    "detected": [
+      2,
+      6
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 6
+  },
+  {
+    "machine": "PMP-03",
+    "expected": [
+      3
+    ],
+    "detected": [
+      3
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 3
+  },
+  {
+    "machine": "MIX-04",
+    "expected": [
+      1,
+      4,
+      7
+    ],
+    "detected": [
+      1,
+      4,
+      7
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 9
+  },
+  {
+    "machine": "ROL-05",
+    "expected": [
+      3,
+      6
+    ],
+    "detected": [
+      3,
+      6
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 6
+  },
+  {
+    "machine": "PKG-06",
+    "expected": [
+      2,
+      5,
+      8
+    ],
+    "detected": [
+      2,
+      5,
+      8
+    ],
+    "missed": [],
+    "unexpected": [],
+    "event_count": 9
+  }
+]

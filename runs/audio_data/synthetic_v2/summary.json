@@ -1,0 +1,22 @@
+{
+  "recordings": 1200,
+  "total_hours": 7.985,
+  "split_counts": {
+    "train": 800,
+    "validation": 200,
+    "test": 200
+  },
+  "fault_type_counts": {
+    "healthy": 600,
+    "crack": 202,
+    "chip": 199,
+    "wear": 199
+  },
+  "fault_events": 1730,
+  "sample_rate_hz": 16000,
+  "independent_split_seeds": {
+    "train": 21871,
+    "validation": 31019,
+    "test": 45053
+  }
+}

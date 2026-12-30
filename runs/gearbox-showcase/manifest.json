@@ -1,0 +1,199 @@
+[
+  {
+    "machine_id": "GBX-01",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 30,
+    "sensor_id": "MIC-01",
+    "audio": "../gearbox/audio/gearbox_faulty.wav",
+    "encoder": "../gearbox/phase_reference.csv",
+    "period_s": 8,
+    "injected_faults": [
+      {
+        "gearId": "G17",
+        "phase": 0.4375,
+        "kind": "crack",
+        "sector": 4,
+        "times_s": [
+          3.5,
+          11.5
+        ]
+      }
+    ]
+  },
+  {
+    "machine_id": "CVR-02",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 8,
+    "sensor_id": "MIC-01",
+    "audio": "CVR-02/CVR-02_fault_showcase.wav",
+    "encoder": "CVR-02/phase_reference.csv",
+    "period_s": 4.8,
+    "injected_faults": [
+      {
+        "gearId": "G02",
+        "phase": 0.19,
+        "kind": "chip",
+        "sector": 2,
+        "times_s": [
+          0.912,
+          5.712,
+          10.512
+        ]
+      },
+      {
+        "gearId": "G06",
+        "phase": 0.68,
+        "kind": "crack",
+        "sector": 6,
+        "times_s": [
+          3.264,
+          8.064,
+          12.864
+        ]
+      }
+    ]
+  },
+  {
+    "machine_id": "PMP-03",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 6,
+    "sensor_id": "MIC-01",
+    "audio": "PMP-03/PMP-03_fault_showcase.wav",
+    "encoder": "PMP-03/phase_reference.csv",
+    "period_s": 5.6,
+    "injected_faults": [
+      {
+        "gearId": "G03",
+        "phase": 0.29,
+        "kind": "wear",
+        "sector": 3,
+        "times_s": [
+          1.624,
+          7.224,
+          12.824
+        ]
+      }
+    ]
+  },
+  {
+    "machine_id": "MIX-04",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 9,
+    "sensor_id": "MIC-01",
+    "audio": "MIX-04/MIX-04_fault_showcase.wav",
+    "encoder": "MIX-04/phase_reference.csv",
+    "period_s": 7.2,
+    "injected_faults": [
+      {
+        "gearId": "G01",
+        "phase": 0.07,
+        "kind": "wear",
+        "sector": 1,
+        "times_s": [
+          0.504,
+          7.704,
+          14.904
+        ]
+      },
+      {
+        "gearId": "G04",
+        "phase": 0.45,
+        "kind": "crack",
+        "sector": 4,
+        "times_s": [
+          3.24,
+          10.44,
+          17.64
+        ]
+      },
+      {
+        "gearId": "G08",
+        "phase": 0.81,
+        "kind": "chip",
+        "sector": 7,
+        "times_s": [
+          5.832,
+          13.032,
+          20.232
+        ]
+      }
+    ]
+  },
+  {
+    "machine_id": "ROL-05",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 12,
+    "sensor_id": "MIC-01",
+    "audio": "ROL-05/ROL-05_fault_showcase.wav",
+    "encoder": "ROL-05/phase_reference.csv",
+    "period_s": 6.4,
+    "injected_faults": [
+      {
+        "gearId": "G02",
+        "phase": 0.31,
+        "kind": "chip",
+        "sector": 3,
+        "times_s": [
+          1.984,
+          8.384,
+          14.784
+        ]
+      },
+      {
+        "gearId": "G09",
+        "phase": 0.72,
+        "kind": "crack",
+        "sector": 6,
+        "times_s": [
+          4.608,
+          11.008,
+          17.408
+        ]
+      }
+    ]
+  },
+  {
+    "machine_id": "PKG-06",
+    "capture_id": "FLEET-FAULTS-v2",
+    "gear_count": 16,
+    "sensor_id": "MIC-01",
+    "audio": "PKG-06/PKG-06_fault_showcase.wav",
+    "encoder": "PKG-06/phase_reference.csv",
+    "period_s": 3.8,
+    "injected_faults": [
+      {
+        "gearId": "G05",
+        "phase": 0.18,
+        "kind": "crack",
+        "sector": 2,
+        "times_s": [
+          0.684,
+          4.484,
+          8.284
+        ]
+      },
+      {
+        "gearId": "G08",
+        "phase": 0.56,
+        "kind": "chip",
+        "sector": 5,
+        "times_s": [
+          2.128,
+          5.928,
+          9.728
+        ]
+      },
+      {
+        "gearId": "G13",
+        "phase": 0.92,
+        "kind": "wear",
+        "sector": 8,
+        "times_s": [
+          3.496,
+          7.296,
+          11.096
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "audio": "gearbox_faulty.wav",
+  "duration_s": 16.0,
+  "model": "mlp",
+  "threshold": 0.32,
+  "status": "repeating_fault_detected",
+  "encoder_index_available": true,
+  "gear_scope_source": null,
+  "events": [
+    {
+      "time_s": 3.50025,
+      "score": 0.999998,
+      "revolution": 1,
+      "sector": 4,
+      "phase_deg": 157.511,
+      "candidate_gear_ids": []
+    },
+    {
+      "time_s": 11.50025,
+      "score": 0.999998,
+      "revolution": 2,
+      "sector": 4,
+      "phase_deg": 157.511,
+      "candidate_gear_ids": []
+    }
+  ]
+}

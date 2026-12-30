@@ -1,0 +1,28 @@
+{
+  "dataset": "DCASE 2025 Challenge Task 2 Development Dataset \u2014 Gearbox",
+  "url": "https://zenodo.org/records/15097779",
+  "authors": "Hitachi and NTT Corporation",
+  "license": "CC BY-NC-SA 4.0",
+  "verified_archive_md5": "9542948d980fd575426f60f2a41060b8",
+  "wav_count": 1300,
+  "split_counts": {
+    "supplemental": 100,
+    "test": 200,
+    "train": 1000
+  },
+  "test_labels": {
+    "anomaly": 100,
+    "normal": 100
+  },
+  "annotation_level": "whole clip only, without encoder or event timestamps",
+  "v1_exploratory_clip_ranking": {
+    "source": {
+      "clips": 100,
+      "clip_auc": 0.5107999999999999
+    },
+    "target": {
+      "clips": 100,
+      "clip_auc": 0.45740000000000003
+    }
+  }
+}
